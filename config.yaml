@@ -1,0 +1,10 @@
+constraints:
+  max_latency_ms: 3000
+  max_memory_mb: 1500
+  min_accuracy: 0.6
+
+weights:
+  accuracy: 0.4
+  speed: 0.3
+  resource: 0.2
+  interpretability: 0.1
